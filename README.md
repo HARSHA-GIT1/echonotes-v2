@@ -1,3 +1,11 @@
+
+
+https://github.com/user-attachments/assets/a0fbf62d-a08a-4b1d-a62c-5cf64794091e
+
+
+
+https://github.com/user-attachments/assets/0f1bd447-79f6-4de3-8b7b-5a607b25cb07
+
 # EchoNotes
 
 **Turn meeting recordings into transcripts, summaries, and action items — automatically.**
